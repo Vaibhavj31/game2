@@ -92,9 +92,9 @@ tictactoe.exe
 
 
 
-\*\*Created by:\*\* \[Utkrisht Srivastava]  
+\*\*Created by:\*\* \[Vaibhav Jain]  
 
-\*\*Date:\*\* 2nd December, 2025  
+\*\*Date:\*\* 3rd December, 2025  
 
 \*\*Language:\*\* C  
 
